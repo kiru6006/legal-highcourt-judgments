@@ -155,7 +155,7 @@ export const DataQualityPage: React.FC = () => {
 
           <div className="flex items-center gap-2 self-start sm:self-auto">
             <a
-              href={`${import.meta.env.BASE_URL || '/'}data/anomaly-summary.json`}
+              href={`${(import.meta.env.BASE_URL || '/').replace(/\/?$/, '/')}data/anomaly-summary.json`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-xs font-medium text-slate-700 dark:text-slate-200 transition"

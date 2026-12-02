@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
-  const base = process.env.BASE_HREF || (mode === 'production' ? '/highcourt-judgment-agent/' : '/');
+  const base = process.env.BASE_HREF || (mode === 'production' ? '/legal-highcourt-judgments/' : '/');
   return {
     base,
     plugins: [react()],

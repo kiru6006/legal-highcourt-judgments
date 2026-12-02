@@ -10,7 +10,7 @@
    - Enforces TypeScript strict check, vitest unit tests, vite build, and `check-budget.sh`.
    - Gate status: **HEALTHY**.
 2. **`pages.yml`**:
-   - Automatically triggers on push to `main`. Deploys client bundle with base path `/highcourt-judgment-agent/`.
+   - Automatically triggers on push to `main`. Deploys client bundle with base path `/legal-highcourt-judgments/` (dynamically resolved via `/${{ github.event.repository.name }}/`).
    - Gate status: **HEALTHY**.
 3. **`nightly.yml`**:
    - Scheduled daily at 02:00 UTC. Executes `pipeline/sync_monitor.py` and `scripts/verify-all.sh`.

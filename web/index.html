@@ -24,6 +24,10 @@
           window.history.replaceState(null, null,
               l.pathname.slice(0, -1) + decoded + l.hash
           );
+        } else if (l.hash && l.hash.indexOf('#/') === 0) {
+          // Compatibility redirect for legacy hash routes (e.g. /#/coverage, /#/how-ai-grounds)
+          var basePath = l.pathname.endsWith('/') ? l.pathname.slice(0, -1) : l.pathname;
+          window.history.replaceState(null, null, basePath + l.hash.slice(1));
         }
       }(window.location))
     </script>

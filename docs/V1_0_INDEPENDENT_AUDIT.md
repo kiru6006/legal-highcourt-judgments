@@ -2,8 +2,8 @@
 
 **Audit Date:** 2026-11-23  
 **Audited Version:** v1.0.0 (Commit `186ddfa` / `cf51a35`, Tag `v1.0.0`)  
-**Repository:** `https://github.com/kiru6006/highcourt-judgment-agent`  
-**Live Application Target:** `https://kiru6006.github.io/highcourt-judgment-agent/`  
+**Repository:** `https://github.com/kiru6006/legal-highcourt-judgments`  
+**Live Application Target:** `https://kiru6006.github.io/legal-highcourt-judgments/`  
 **Audit Team Roles:** Principal Software Architect, Senior React & TypeScript Architect, Python Data Engineering Architect, Search & IR Engineer, AI/ML & RAG Evaluation Engineer, Senior Indian Advocate & Legal Research Expert, QA Automation Architect, DevOps & GitHub Actions Engineer, Senior UI/UX Accessibility Expert.
 
 ---
@@ -29,7 +29,7 @@ However, an exhaustive, multi-disciplinary technical audit across source code, p
 ## 2. Repository & Deployment Details
 
 - **Git Branch / Tag:** `audit/v1.0.0-review` branched from `main` (commit `186ddfa`, tagged `v1.0.0`, `phase-12`, `phase-11`).
-- **Live Deployment:** GitHub Pages (`https://kiru6006.github.io/highcourt-judgment-agent/`).
+- **Live Deployment:** GitHub Pages (`https://kiru6006.github.io/legal-highcourt-judgments/`).
   - Edge POP: Fastly/GitHub Pages CDN (observed in Chennai `cache-maa10220-MAA`).
   - Response Code: `HTTP/2 200 OK`.
   - Content-Type: `text/html; charset=utf-8`.

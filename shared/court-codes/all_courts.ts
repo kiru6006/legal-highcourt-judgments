@@ -249,8 +249,8 @@ export const ALL_25_HIGH_COURTS: readonly HighCourtDetail[] = [
       { bench_code: 'kar_kalaburagi', bench_name: 'Kalaburagi (Gulbarga) Bench', bench_type: 'Permanent Bench', city: 'Kalaburagi', state: 'Karnataka' }
     ],
     states_or_territories_served: ['Karnataka'],
-    official_website: 'https://karnatakahihecourt.kar.nic.in',
-    official_judgment_portal: 'https://karnatakahihecourt.kar.nic.in/judgments.php',
+    official_website: 'https://karnatakahighcourt.kar.nic.in',
+    official_judgment_portal: 'https://karnatakahighcourt.kar.nic.in/judgments.php',
     source_adapter: 's3_aws_open_data',
     available_years: [2022, 2023, 2024, 2025, 2026],
     indexed_document_count: 18,

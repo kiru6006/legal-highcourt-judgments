@@ -1,7 +1,7 @@
 [
   {
     "name": "GitHub Pages (Same-Origin)",
-    "url": "https://kiru6006.github.io/highcourt-judgment-agent/",
+    "url": "https://kiru6006.github.io/legal-highcourt-judgments/",
     "status_code": 404,
     "cors_header": "MISSING",
     "browser_cors_supported": true,
@@ -11,7 +11,7 @@
   },
   {
     "name": "jsDelivr CDN (Data Branch)",
-    "url": "https://cdn.jsdelivr.net/gh/kiru6006/highcourt-judgment-agent@main/README.md",
+    "url": "https://cdn.jsdelivr.net/gh/kiru6006/legal-highcourt-judgments@main/README.md",
     "status_code": 206,
     "cors_header": "*",
     "browser_cors_supported": true,
@@ -21,7 +21,7 @@
   },
   {
     "name": "GitHub Release Asset",
-    "url": "https://github.com/kiru6006/highcourt-judgment-agent/releases/download/phase-1/release.json",
+    "url": "https://github.com/kiru6006/legal-highcourt-judgments/releases/download/phase-1/release.json",
     "status_code": 404,
     "cors_header": "MISSING",
     "browser_cors_supported": false,

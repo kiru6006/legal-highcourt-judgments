@@ -2,13 +2,13 @@
 
 > **Static-first Indian High Court judgment search engine and grounded AI legal reader built for advocates, judicial law clerks, and legal researchers.**
 
-[![Deployment Status](https://img.shields.io/badge/Deployment-GitHub%20Pages-blue)](https://kiru6006.github.io/highcourt-judgment-agent/)
-[![Live Demo](https://img.shields.io/badge/Demo-Live%20on%20Web-success)](https://kiru6006.github.io/highcourt-judgment-agent/)
+[![Deployment Status](https://img.shields.io/badge/Deployment-GitHub%20Pages-blue)](https://kiru6006.github.io/legal-highcourt-judgments/)
+[![Live Demo](https://img.shields.io/badge/Demo-Live%20on%20Web-success)](https://kiru6006.github.io/legal-highcourt-judgments/)
 [![License: CC-BY-4.0](https://img.shields.io/badge/Data%20License-CC--BY--4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Architecture](https://img.shields.io/badge/Architecture-Static--First%20%7C%20Web%20Worker-emerald)](#2-architecture--data-flow)
 [![Verification Suite](https://img.shields.io/badge/Verification-5%2F5%20Gates%20Passed-brightgreen)](scripts/verify-all.sh)
 
-[👉 **Launch Live Web App (GitHub Pages)**](https://kiru6006.github.io/highcourt-judgment-agent/)
+[👉 **Launch Live Web App (GitHub Pages)**](https://kiru6006.github.io/legal-highcourt-judgments/)
 
 > **Static-First • Zero-Server • Zero-Mandatory-Key**: Runs 100% statically in the browser on GitHub Pages with pre-computed demo answers and optional Bring-Your-Own-Key (BYOK) Gemini API stored strictly in client `localStorage`.
 
@@ -27,9 +27,9 @@
 - **Advocate Workspace & Court Memo Print**: Case folder organization, inline advocate hearing notes, 2–5 Precedent Comparison Matrix, and one-click clean A4 court memorandum printing.
 - **Multi-Source External Web Fallbacks**: Zero-key deep-link generator for official eCourts records, High Court portals, and Indian Kanoon when researching outside local corpus shards.
 
-> **Corpus Coverage & Ingestion Metrics**: Inspect the live [Corpus Coverage Dashboard](https://kiru6006.github.io/highcourt-judgment-agent/#/coverage) or read the [Five-Year Coverage Report](docs/CORPUS_COVERAGE_REPORT.md).
+> **Corpus Coverage & Ingestion Metrics**: Inspect the live [Corpus Coverage Dashboard](https://kiru6006.github.io/legal-highcourt-judgments/coverage) or read the [Five-Year Coverage Report](docs/CORPUS_COVERAGE_REPORT.md).
 > **Design Audit & Benchmarks**: Review the full UI/UX audit report, scorecard (52.6% Now $\to$ 96.3% Target), and design tokens in [design-suggestion.md](design-suggestion.md).
-> **Verifiable Legal AI**: Wondering how hallucinations are eliminated? Read our technical breakdown on [How Nyaya AI Reader Grounds AI Answers](docs/HOW_AI_GROUNDS.md) (or live at [`/how-ai-grounds`](https://kiru6006.github.io/highcourt-judgment-agent/#/how-ai-grounds)).
+> **Verifiable Legal AI**: Wondering how hallucinations are eliminated? Read our technical breakdown on [How Nyaya AI Reader Grounds AI Answers](docs/HOW_AI_GROUNDS.md) (or live at [`/how-ai-grounds`](https://kiru6006.github.io/legal-highcourt-judgments/how-ai-grounds)).
 
 ---
 
@@ -274,7 +274,7 @@ highcourt-judgment-agent/
 ```
 
 ### Step 1: Instant Search & Multi-Source Discovery (< 1 min)
-1. Open the [Nyaya AI Reader Live Web App](https://kiru6006.github.io/highcourt-judgment-agent/).
+1. Open the [Nyaya AI Reader Live Web App](https://kiru6006.github.io/legal-highcourt-judgments/).
 2. Type your legal proposition, party name, or citation (e.g. `Section 482 CrPC delay quashing FIR` or `Crl.O.P. No. 100`).
 3. Refine using the left rail:
    - **High Court & Bench**: Filter by Madras (Principal Seat vs. Madurai Bench), Karnataka, Delhi, or Bombay.

@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const LIVE_URL = 'https://kiru6006.github.io/highcourt-judgment-agent';
+const LIVE_URL = 'https://kiru6006.github.io/legal-highcourt-judgments';
 const REPORT_PATH = path.resolve(__dirname, 'live_site_report.json');
 
 interface RouteAudit {
@@ -35,10 +35,13 @@ async function run() {
   const testRoutes = [
     '/',
     '/search',
-    '/case/HCMA01-CRL-OP-2022-101',
+    '/case/synth-hc-madras-001',
     '/links',
     '/folders',
     '/about-data',
+    '/data-quality',
+    '/coverage',
+    '/how-ai-grounds',
   ];
 
   for (const vp of viewports) {
@@ -55,7 +58,7 @@ async function run() {
         }
       });
 
-      const fullUrl = `${LIVE_URL}/#${r}`;
+      const fullUrl = `${LIVE_URL}${r}`;
       const startTime = Date.now();
       let status = 200;
 
@@ -96,7 +99,7 @@ async function run() {
   const directContext = await browser.newContext();
   const directPage = await directContext.newPage();
   try {
-    const directResp = await directPage.goto(`${LIVE_URL}/case/HCMA01-CRL-OP-2022-101`, { waitUntil: 'load', timeout: 15000 });
+    const directResp = await directPage.goto(`${LIVE_URL}/case/synth-hc-madras-001`, { waitUntil: 'load', timeout: 15000 });
     // GitHub pages returns 404 for subpath unless 404.html redirects to index.html
     const finalUrl = directPage.url();
     results.deepLinkRefreshOk = !finalUrl.includes('404') && (directResp?.status() === 200 || directResp?.status() === 304);

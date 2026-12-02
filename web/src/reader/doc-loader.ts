@@ -1,6 +1,7 @@
 import { JudgmentDocument } from '../types/schema';
 import { SYNTHETIC_JUDGMENTS } from '../fixtures/synthetic-judgments';
 import { Manifest } from '../search/types';
+import { readJsonOrGzip } from '../utils/fetch-json';
 
 // In-memory LRU document cache
 const documentCache = new Map<string, JudgmentDocument>();
@@ -58,14 +59,7 @@ export async function fetchJudgmentDocument(
         const dRes = await fetch(docsUrl);
         if (!dRes.ok) continue;
 
-        let docsList: JudgmentDocument[] = [];
-        if (typeof DecompressionStream !== 'undefined' && dRes.body) {
-          const ds = dRes.body.pipeThrough(new DecompressionStream('gzip'));
-          const decompResp = new Response(ds);
-          docsList = await decompResp.json();
-        } else {
-          docsList = await dRes.json();
-        }
+        const docsList = await readJsonOrGzip<JudgmentDocument[]>(dRes);
 
         for (const doc of docsList) {
           documentCache.set(doc.jid, doc);

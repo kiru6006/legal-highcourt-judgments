@@ -6,6 +6,7 @@ import {
   WorkerResponse
 } from './types';
 import { SearchFilters } from '../types/schema';
+import { readJsonOrGzip } from '../utils/fetch-json';
 
 export class SearchClient {
   private worker: Worker | null = null;
@@ -49,7 +50,9 @@ export class SearchClient {
   /**
    * Loads the manifest and initializes the search worker with initial shard records
    */
-  public async initialize(baseHref: string = '/highcourt-judgment-agent/'): Promise<{ totalDocs: number }> {
+  public async initialize(
+    baseHref: string = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) || '/legal-highcourt-judgments/'
+  ): Promise<{ totalDocs: number }> {
     if (!this.worker) {
       throw new Error('Web Worker not supported in this environment');
     }
@@ -134,16 +137,7 @@ export class SearchClient {
         throw new Error(`Failed to fetch shard ${url} (status ${res.status})`);
       }
 
-      // Use DecompressionStream if available in modern browsers
-      if (typeof DecompressionStream !== 'undefined' && res.body) {
-        const decompressedStream = res.body.pipeThrough(new DecompressionStream('gzip'));
-        const decompressedResponse = new Response(decompressedStream);
-        return await decompressedResponse.json();
-      } else {
-        // Fallback for environment without DecompressionStream
-        const text = await res.text();
-        return JSON.parse(text);
-      }
+      return await readJsonOrGzip<SearchShardRecord[]>(res);
     } catch (err) {
       clearTimeout(timeoutId);
       throw err;

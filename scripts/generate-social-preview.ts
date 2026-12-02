@@ -144,7 +144,7 @@ async function run() {
   </div>
   <div class="footer">
     <span>Free & Open Source &bull; CC-BY-4.0 &bull; Built on Indian High Court Open Data</span>
-    <span><strong>kiru6006.github.io/highcourt-judgment-agent</strong></span>
+    <span><strong>kiru6006.github.io/legal-highcourt-judgments</strong></span>
   </div>
 </body>
 </html>

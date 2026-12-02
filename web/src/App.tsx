@@ -11,6 +11,7 @@ import { FoldersPage } from './pages/FoldersPage';
 import { AboutDataPage } from './pages/AboutDataPage';
 import { DataQualityPage } from './pages/DataQualityPage';
 import { CorpusCoveragePage } from './pages/CorpusCoveragePage';
+import { HowAiGroundsPage } from './pages/HowAiGroundsPage';
 
 export const App: React.FC = () => {
   // Theme state
@@ -79,6 +80,7 @@ export const App: React.FC = () => {
             <Route path="/about-data" element={<AboutDataPage />} />
             <Route path="/data-quality" element={<DataQualityPage />} />
             <Route path="/coverage" element={<CorpusCoveragePage />} />
+            <Route path="/how-ai-grounds" element={<HowAiGroundsPage />} />
             <Route path="*" element={<Navigate to="/search" replace />} />
           </Routes>
         </div>

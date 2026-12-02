@@ -6,6 +6,7 @@ import { LeftRailFacets } from '../components/LeftRailFacets';
 import { ResultCard } from '../components/ResultCard';
 import { SearchEngine } from '../search/search-engine';
 import { SearchResponse, SearchShardRecord } from '../search/types';
+import { readJsonOrGzip } from '../utils/fetch-json';
 import { Scale, SlidersHorizontal, Clock, Database, Globe, ExternalLink, FilterX, Sparkles, X } from 'lucide-react';
 
 interface SearchPageProps {
@@ -98,14 +99,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({
             const sRes = await fetch(shardUrl);
             if (!sRes.ok) continue;
 
-            let records: SearchShardRecord[] = [];
-            if (typeof DecompressionStream !== 'undefined' && sRes.body) {
-              const ds = sRes.body.pipeThrough(new DecompressionStream('gzip'));
-              const decompResp = new Response(ds);
-              records = await decompResp.json();
-            } else {
-              records = await sRes.json();
-            }
+            const records = await readJsonOrGzip<SearchShardRecord[]>(sRes);
 
             if (isMounted && records.length > 0) {
               engine.addRecords(records, shard.shard_id);

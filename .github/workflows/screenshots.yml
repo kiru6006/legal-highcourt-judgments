@@ -36,6 +36,8 @@ jobs:
 
       - name: Build Web Application
         run: cd web && npm run build && cd ..
+        env:
+          BASE_HREF: /${{ github.event.repository.name }}/
 
       - name: Generate Social Preview
         run: npx tsx scripts/generate-social-preview.ts

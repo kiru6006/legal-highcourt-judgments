@@ -34,7 +34,7 @@
 ### D-002: Static-First Hosting on GitHub Pages
 - **Status**: Accepted
 - **Date**: 2026-11-23
-- **Context**: The deployment target is GitHub Pages (`https://kiru6006.github.io/highcourt-judgment-agent/`). GitHub Pages serves static files only and cannot host Python runtimes (FastAPI) or server databases (PostgreSQL/DuckDB server).
+- **Context**: The deployment target is GitHub Pages (`https://kiru6006.github.io/legal-highcourt-judgments/`). GitHub Pages serves static files only and cannot host Python runtimes (FastAPI) or server databases (PostgreSQL/DuckDB server).
 - **Decision**: Deploy 100% static application to GitHub Pages. All heavy computation (data ingestion, PDF extraction, indexing, embedding) runs offline inside GitHub Actions. No backend server is required at runtime.
 - **Consequences**: Zero hosting infrastructure cost, high reliability, zero operational downtime, but runtime search is bounded by browser memory and shard download size.
 

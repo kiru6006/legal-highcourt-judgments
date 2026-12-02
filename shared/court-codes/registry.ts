@@ -120,7 +120,7 @@ export const COURT_CODE_REGISTRY: readonly CourtCodeEntry[] = [
     officialDescription: "Writ Petition",
     normalizedType: "W.P.",
     jurisdiction: "Writ",
-    sourceUrl: "https://karnatakahihecourt.kar.nic.in/",
+    sourceUrl: "https://karnatakahighcourt.kar.nic.in/",
     verifiedOn: "2026-11-24",
     status: "verified"
   },
@@ -131,7 +131,7 @@ export const COURT_CODE_REGISTRY: readonly CourtCodeEntry[] = [
     officialDescription: "Writ Appeal",
     normalizedType: "W.A.",
     jurisdiction: "Appellate",
-    sourceUrl: "https://karnatakahihecourt.kar.nic.in/",
+    sourceUrl: "https://karnatakahighcourt.kar.nic.in/",
     verifiedOn: "2026-11-24",
     status: "verified"
   },
@@ -142,7 +142,7 @@ export const COURT_CODE_REGISTRY: readonly CourtCodeEntry[] = [
     officialDescription: "Criminal Petition",
     normalizedType: "Crl.P.",
     jurisdiction: "Original",
-    sourceUrl: "https://karnatakahihecourt.kar.nic.in/",
+    sourceUrl: "https://karnatakahighcourt.kar.nic.in/",
     verifiedOn: "2026-11-24",
     status: "verified"
   },
@@ -153,7 +153,7 @@ export const COURT_CODE_REGISTRY: readonly CourtCodeEntry[] = [
     officialDescription: "Criminal Appeal",
     normalizedType: "Crl.A.",
     jurisdiction: "Appellate",
-    sourceUrl: "https://karnatakahihecourt.kar.nic.in/",
+    sourceUrl: "https://karnatakahighcourt.kar.nic.in/",
     verifiedOn: "2026-11-24",
     status: "verified"
   },
@@ -164,7 +164,7 @@ export const COURT_CODE_REGISTRY: readonly CourtCodeEntry[] = [
     officialDescription: "Regular First Appeal",
     normalizedType: "R.F.A.",
     jurisdiction: "Appellate",
-    sourceUrl: "https://karnatakahihecourt.kar.nic.in/",
+    sourceUrl: "https://karnatakahighcourt.kar.nic.in/",
     verifiedOn: "2026-11-24",
     status: "verified"
   },
@@ -175,7 +175,7 @@ export const COURT_CODE_REGISTRY: readonly CourtCodeEntry[] = [
     officialDescription: "Miscellaneous First Appeal",
     normalizedType: "M.F.A.",
     jurisdiction: "Appellate",
-    sourceUrl: "https://karnatakahihecourt.kar.nic.in/",
+    sourceUrl: "https://karnatakahighcourt.kar.nic.in/",
     verifiedOn: "2026-11-24",
     status: "verified"
   },

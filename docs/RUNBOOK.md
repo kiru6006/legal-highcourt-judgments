@@ -28,7 +28,7 @@ npm run build
 # Serve production build locally
 npm run preview
 ```
-Visit `http://localhost:4173/highcourt-judgment-agent/` to preview under the production base href.
+Visit `http://localhost:4173/legal-highcourt-judgments/` to preview under the production base href.
 
 ---
 
@@ -70,7 +70,7 @@ PYTHONPATH=. python pipeline/manifest_builder.py data/shards data/shards/manifes
 ### 3.2 Pages Deployment (`.github/workflows/pages.yml`)
 - Triggers automatically on push to `main` when web code or data artifacts change.
 - Steps:
-  1. Builds React 18+ Vite application with `base: '/highcourt-judgment-agent/'`.
+  1. Builds React 18+ Vite application with `base: '/legal-highcourt-judgments/'`.
   2. Embeds sample shards and manifest into `dist/data-sample/`.
   3. Enforces the 500 MB Pages budget gate.
   4. Deploys to GitHub Pages via `actions/deploy-pages@v4`.
@@ -141,7 +141,7 @@ When total corpus exceeds GitHub Pages' 500 MB ceiling:
 This section guides practicing advocates, judicial law clerks, and students on using Nyaya AI Reader for live case research, hearing prep, and memo generation.
 
 ### 5.1 Instant Zero-Install Launch
-1. Open the [Live Web App](https://kiru6006.github.io/highcourt-judgment-agent/).
+1. Open the [Live Web App](https://kiru6006.github.io/legal-highcourt-judgments/).
 2. The app loads statically in your browser. All search indexing, vector retrieval, and data processing run locally inside Web Workers without transmitting queries to a backend server.
 
 ### 5.2 Searching Case Law & Utilizing Facet Filters

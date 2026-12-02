@@ -1,6 +1,6 @@
 # Nyaya AI Reader: Final Comprehensive Platform Audit Report
-**Repository:** `https://github.com/kiru6006/highcourt-judgment-agent`  
-**Deployment Target:** `https://kiru6006.github.io/highcourt-judgment-agent/`  
+**Repository:** `https://github.com/kiru6006/legal-highcourt-judgments`  
+**Deployment Target:** `https://kiru6006.github.io/legal-highcourt-judgments/`  
 **Audit Timestamp:** 2026-11-23 21:56:00 UTC  
 **Audited Against:** 13-Phase Playbook, PRD, Architecture Specs, ADRs D-001 through D-011, and Hard Performance Budgets.
 

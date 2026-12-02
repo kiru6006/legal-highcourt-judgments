@@ -60,11 +60,11 @@ def test_host(name, url, range_header=None):
 def run_hosting_tests():
     hosts_to_test = [
         # 1. GitHub Pages
-        ("GitHub Pages (Same-Origin)", "https://kiru6006.github.io/highcourt-judgment-agent/", None),
+        ("GitHub Pages (Same-Origin)", "https://kiru6006.github.io/legal-highcourt-judgments/", None),
         # 2. jsDelivr CDN
-        ("jsDelivr CDN (Data Branch)", "https://cdn.jsdelivr.net/gh/kiru6006/highcourt-judgment-agent@main/README.md", "bytes=0-1024"),
+        ("jsDelivr CDN (Data Branch)", "https://cdn.jsdelivr.net/gh/kiru6006/legal-highcourt-judgments@main/README.md", "bytes=0-1024"),
         # 3. GitHub Release Asset simulation (GitHub tag release download)
-        ("GitHub Release Asset", "https://github.com/kiru6006/highcourt-judgment-agent/releases/download/phase-1/release.json", None),
+        ("GitHub Release Asset", "https://github.com/kiru6006/legal-highcourt-judgments/releases/download/phase-1/release.json", None),
         # 4. AWS S3 Direct Anonymous
         ("AWS S3 Direct (ap-south-1)", "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/court-codes.json", "bytes=0-512")
     ]

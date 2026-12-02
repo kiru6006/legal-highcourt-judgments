@@ -43,4 +43,4 @@ Nyaya AI Reader enforces a strict, four-stage zero-trust pipeline executed direc
 - Grounding specification: [`docs/AI_GROUNDING_SPEC.md`](AI_GROUNDING_SPEC.md)
 - Client verifier implementation: [`web/src/copilot/verifier.ts`](../web/src/copilot/verifier.ts)
 - Automated verification tests: [`web/src/copilot/verifier.test.ts`](../web/src/copilot/verifier.test.ts)
-- Interactive Trust Page (Live Route): [`/how-ai-grounds`](https://kiru6006.github.io/highcourt-judgment-agent/#/how-ai-grounds)
+- Interactive Trust Page (Live Route): [`/how-ai-grounds`](https://kiru6006.github.io/legal-highcourt-judgments/how-ai-grounds)

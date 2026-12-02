@@ -33,7 +33,7 @@ export const LinksPage: React.FC = () => {
         {
           name: 'Karnataka High Court Orders Portal',
           desc: 'Bengaluru, Dharwad, and Kalaburagi bench orders',
-          url: `https://karnatakahihecourt.kar.nic.in/`,
+          url: `https://karnatakahighcourt.kar.nic.in/`,
         },
       ],
     },

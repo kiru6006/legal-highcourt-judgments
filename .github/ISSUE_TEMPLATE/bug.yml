@@ -21,7 +21,7 @@ body:
       label: Steps to Reproduce
       description: Exact steps to trigger the bug.
       placeholder: |
-        1. Open https://kiru6006.github.io/highcourt-judgment-agent/
+        1. Open https://kiru6006.github.io/legal-highcourt-judgments/
         2. Search for '...'
         3. Click on judgment '...'
     validations:

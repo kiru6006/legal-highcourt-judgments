@@ -23,12 +23,14 @@ function getMimeType(filePath: string): string {
   }
 }
 
+const BASE_PATH = (process.env.BASE_HREF || '/legal-highcourt-judgments').replace(/\/$/, '');
+
 async function startServer(port: number): Promise<http.Server> {
   const server = http.createServer((req, res) => {
     let reqPath = req.url?.split('?')[0] || '/';
     // Strip Vite base href if present
-    if (reqPath.startsWith('/highcourt-judgment-agent')) {
-      reqPath = reqPath.replace(/^\/highcourt-judgment-agent/, '');
+    if (BASE_PATH && reqPath.startsWith(BASE_PATH)) {
+      reqPath = reqPath.slice(BASE_PATH.length);
     }
     if (!reqPath || reqPath === '') {
       reqPath = '/';
@@ -63,7 +65,7 @@ async function run() {
 
   const port = 4173;
   const server = await startServer(port);
-  const baseUrl = `http://localhost:${port}/highcourt-judgment-agent`;
+  const baseUrl = `http://localhost:${port}${BASE_PATH}`;
   console.log(`Preview server listening at ${baseUrl}`);
 
   const browser = await chromium.launch({ headless: true });
@@ -88,7 +90,7 @@ async function run() {
 
     // 2. Judgment Reader Screen
     console.log('Capturing Judgment Reader Screen...');
-    await page.goto(`${baseUrl}/case/HCMA01-CRL-OP-2022-101`);
+    await page.goto(`${baseUrl}/case/synth-hc-madras-001`);
     await page.waitForLoadState('networkidle');
     await page.waitForTimeout(1200);
     await page.screenshot({ path: path.join(OUTPUT_DIR, '02-reader.png'), fullPage: false });

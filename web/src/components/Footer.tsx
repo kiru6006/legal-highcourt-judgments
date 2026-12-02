@@ -22,6 +22,10 @@ export const Footer: React.FC = () => {
             Data Quality & Anomalies
           </Link>
           <span>•</span>
+          <Link to="/how-ai-grounds" className="hover:text-amber-600 dark:hover:text-amber-400 transition">
+            How AI Grounds
+          </Link>
+          <span>•</span>
           <Link to="/folders" className="hover:text-amber-600 dark:hover:text-amber-400 transition">
             Advocate Folders
           </Link>
